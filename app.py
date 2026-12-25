@@ -29,15 +29,10 @@ GROQ_MODEL = "llama-3.3-70b-versatile"
 db.init_db()
 
 CONTEXT_PRESETS: Dict[str, str] = {
-    "PT RKARI": (
-        "PT RKARI bergerak di bidang rope access, pembersihan kaca gedung, "
-        "building maintenance, dan waterproofing. Range harga: Rp 15-25jt "
-        "(proyek kecil), Rp 30-60jt (proyek menengah), Rp 60-100jt+ "
-        "(proyek besar). Kontak: putraavaar@gmail.com."),
-    "AVA.Group": (
-        "AVA.Group adalah grup layanan profesional yang menaungi unit rope "
-        "access, maintenance gedung, dan layanan kebersihan industrial. "
-        "Selalu profesional, responsif, dan solutif. Kontak: putraavaar@gmail.com."),
+    "Jasa gedung (contoh)": (
+        "Perusahaan contoh di bidang perawatan dan pembersihan gedung. "
+        "Harga diberikan setelah survei lokasi. Selalu profesional, "
+        "responsif, dan solutif."),
     "Generic": (
         "Perusahaan jasa profesional umum. Balas dengan sopan, jelas, dan "
         "berorientasi solusi tanpa menyebut detail harga spesifik."),
